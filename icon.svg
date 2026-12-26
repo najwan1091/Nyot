@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#11966A"/><stop offset="1" stop-color="#075D41"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFD98A"/><stop offset="1" stop-color="#E9A93F"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="13" fill="url(#bg)"/>
+  <circle cx="39" cy="11" r="11" fill="#fff" fill-opacity=".08"/>
+  <circle cx="8" cy="40" r="12" fill="#F6C56A" fill-opacity=".12"/>
+  <rect x="9" y="14" width="25" height="13" rx="3.5" fill="#F6D9A8"/>
+  <path d="M13 18h15M13 21h11" stroke="#D9B274" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="7" y="21" width="30" height="20" rx="8" fill="#FFF8EF"/>
+  <path d="M11 27h17" stroke="#EADAC4" stroke-width="2" stroke-linecap="round"/>
+  <rect x="28" y="24" width="12" height="14" rx="6" fill="#0B7A55"/>
+  <circle cx="32" cy="31" r="4.2" fill="url(#coin)" stroke="#9B6518" stroke-opacity=".5"/>
+  <circle cx="37" cy="12" r="7.5" fill="url(#coin)" stroke="#9B6518" stroke-opacity=".5"/>
+  <circle cx="37" cy="12" r="4.6" fill="none" stroke="#9B6518" stroke-opacity=".45"/>
+</svg>
