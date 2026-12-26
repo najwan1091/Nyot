@@ -1,0 +1,42 @@
+{
+  "id": "./",
+  "name": "Duit Pelajar — Catat Duit Anda",
+  "short_name": "Duit Pelajar",
+  "description": "Aplikasi catat duit masuk dan keluar untuk pelajar sekolah menengah: transaksi, bajet, simpanan, senarai hajat dan laporan. Berfungsi luar talian dan menyimpan data pada peranti anda.",
+  "lang": "ms",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#0b1424",
+  "theme_color": "#0f1b2d",
+  "categories": ["finance", "education", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
